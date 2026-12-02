@@ -593,15 +593,21 @@ export const stories: Story[] = [
     location: "United States",
     headline: "Bemotrizinol is now permitted in U.S. over-the-counter sunscreens",
     shortHeadline: "The U.S. added its first new sunscreen active in decades",
-    dek: "The FDA issued a final order allowing bemotrizinol at concentrations up to 6%. Product launches still depend on manufacturers and compliant finished formulas.",
+    dek: "The FDA added bemotrizinol at up to 6% in 2026. U.S. product labels are now documented, including Anthelios UV Defense SPF 50; a label record is not proof of retail stock or individual FDA product approval.",
     date: "2026-06-09",
     dateLabel: "June 9, 2026",
     grade: "A",
     color: "cobalt",
     signal: "Final regulatory action",
     whyItMatters: "It expands the set of UV filters available to U.S. formulators and may enable more cosmetically elegant broad-spectrum products.",
-    limitations: "Permission is not the same as immediate shelf availability, and it does not make every future formula equally protective or tolerable.",
+    limitations: "Grade A applies to the final regulatory action, not a product ranking. DailyMed records manufacturer-submitted labels, not independently tested performance, retail stock or individual FDA product approval. The brand listing is commercial evidence of its offer, not independent evidence of superiority.",
+    updates: [{ kind: "update", date: "2026-12-02", dateLabel: "December 2, 2026", note: "Added three exact U.S. label records and a separately attributed Anthelios manufacturer listing. Replaced future-only availability wording, distinguished Unblock Screen from Fave Screen, and clarified the order’s effective date and scoped exclusivity. June 9 remains the original FDA announcement date; recorded marketing dates do not establish retail stock." }],
     sources: [
+      { label: "FDA — final order OTC000039, sections V–VI (exclusivity and effective date)", url: "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/Order/OTC000039_Final_Administrative_Order062026.pdf", published: "June 10, 2026; stated effective date August 9, 2026" },
+      { label: "DailyMed — U.S. Anthelios UV Defense SPF 50, NDC 82046-143", url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f609600-a3f5-96db-e063-6394a90ab843", published: "Label revised November 4, 2026; recorded marketing start October 20, 2026" },
+      { label: "DailyMed — U.S. Ultra Violette Unblock Screen SPF 50, NDC 84803-116", url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56ad0dce-410e-9d78-e063-6294a90a1c3e", published: "Label and recorded marketing start August 9, 2026" },
+      { label: "DailyMed — U.S. Ultra Violette Fave Screen SPF 50, NDC 84803-117", url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5739c5b9-00d8-75a8-e063-6394a90aa8c7", published: "Label and recorded marketing start September 1, 2026" },
+      { label: "La Roche-Posay U.S. — Anthelios UV Defense SPF 50 product listing (commercial source)", url: "https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-uv-defense-spf-50-with-bemt-3606000625143.html", published: "Listing checked December 2, 2026" },
       {
         label: "U.S. Food and Drug Administration — final action announcement",
         url: "https://www.fda.gov/news-events/press-announcements/fda-expands-sunscreen-options-first-time-20-years",
@@ -616,21 +622,23 @@ export const stories: Story[] = [
       {
         heading: "What changed",
         paragraphs: [
-          "The U.S. Food and Drug Administration added bemotrizinol to the over-the-counter sunscreen monograph after reviewing a submitted order request and public comments. The final conditions permit use at concentrations up to 6% when the finished product meets the rest of the monograph requirements.",
+          "FDA announced the addition on June 9, 2026. Final order OTC000039 was issued June 10 and states an August 9, 2026 effective date, subject to its dispute provision. It permits bemotrizinol up to 6% in finished products meeting the order and other applicable requirements. Section V provides 18 months of exclusivity for DSM Nutritional Products LLC and its relevant licensees, assignees or successors, beginning when DSM may lawfully market under the order; it is not unrestricted permission for every manufacturer.",
           "Bemotrizinol has been used in sunscreens in Europe and other markets for years. In the United States, sunscreens are regulated as nonprescription drugs, so a filter cannot simply be imported into a domestic formula because it is accepted elsewhere.",
         ],
       },
       {
-        heading: "What shoppers should expect",
+        heading: "U.S. labels now documented",
         paragraphs: [
-          "The order opens a regulatory door; it does not set a retail date. Manufacturers decide whether and when to develop, test, label, and distribute compliant products.",
+          "As checked December 2, 2026, DailyMed lists U.S. Anthelios UV Defense Invisible Sunscreen Broad Spectrum SPF 50, NDC 82046-143, with bemotrizinol 2%, avobenzone 3%, homosalate 11%, octisalate 5% and octocrylene 6%. Its recorded marketing start is October 20, 2026. The La Roche-Posay U.S. product page separately lists this variant and matching active percentages. That manufacturer listing is commercial; we have not verified store stock, purchase fulfillment or comparative performance. Other Anthelios products and overseas variants may differ.",
+          "Ultra Violette Unblock Screen SPF 50, NDC 84803-116, lists bemotrizinol 3%, octocrylene 6% and zinc oxide 10%, with a recorded marketing start of August 9, 2026. U.S. Fave Screen Broad Spectrum SPF 50, NDC 84803-117, is a separate formula: bemotrizinol 5%, avobenzone 3% and octisalate 5%, with a recorded marketing start of September 1, 2026. Fave Screen is not the Australian Fave Fluid SPF 50+.",
+          "These DailyMed records identify OTC monograph drug labels under M020. A recorded marketing start is a label-data field, not an observed retail launch; an NDC or DailyMed listing does not establish individual FDA product approval. Monograph products can be marketed without an approved drug application when all applicable requirements are met.",
           "A filter name alone cannot tell you how a finished sunscreen will feel or perform. Look for broad-spectrum labeling, an SPF appropriate to your use, water resistance when needed, and a texture you will apply generously and repeat.",
         ],
       },
       {
         heading: "The considered take",
         paragraphs: [
-          "This is a meaningful regulatory update, not a reason to wait for a future launch before protecting your skin. Existing broad-spectrum sunscreens remain useful when applied correctly alongside shade, clothing, and other sun-protective measures.",
+          "These records update availability context, not the evidence that one brand prevents more skin cancer than another. Keep using a verified broad-spectrum sunscreen as directed alongside shade, clothing and other sun-protective measures. Anthelios’s label instructs users to choose a water-resistant sunscreen for swimming or sweating; its hydration and antioxidant marketing claims do not extend UV protection or replace reapplication.",
         ],
       },
     ],

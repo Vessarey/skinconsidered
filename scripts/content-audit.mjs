@@ -60,7 +60,7 @@ const PROCEDURE_CONCERNS = [
 const PROCEDURE_SETTINGS = ["Spa or esthetician", "Medical office", "Physician-performed"];
 const DOWNTIME_BANDS = ["None", "1–3 days", "4–7 days", "1–3 weeks", "3+ weeks"];
 const COST_BANDS = ["Under $250", "$250–$750", "$750–$2,000", "Over $2,000", "No reliable estimate"];
-const SOURCE_TYPES = ["Regulator", "Public health agency", "Professional society", "Literature", "Statistics", "Archive", "First-person media"];
+const SOURCE_TYPES = ["Regulator", "Public health agency", "Professional society", "Literature", "Statistics", "Archive", "First-person media", "Manufacturer"];
 const SOURCE_REGIONS = ["United States", "Europe", "Asia", "Oceania", "Latin America", "Global"];
 
 const failures = [];
