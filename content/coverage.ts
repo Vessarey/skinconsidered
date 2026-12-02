@@ -71,6 +71,18 @@ export const taxonomy: TaxonomyTopic[] = [
 ];
 
 export const sourceRegistry: SourceRegistryEntry[] = [
+  {
+    id: "la-roche-posay-us",
+    name: "La Roche-Posay U.S. · manufacturer product listings",
+    jurisdiction: "United States",
+    region: "United States",
+    type: "Manufacturer",
+    covers: ["Exact U.S. product variants", "Manufacturer-attributed listing and ingredient claims"],
+    cadence: "Before product-label or availability updates",
+    url: "https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-uv-defense-spf-50-with-bemt-3606000625143.html",
+    domains: ["laroche-posay.us"],
+    note: "Commercial source with an interest in product sales. A listing is not independent clinical evidence, verified stock or FDA product approval; drug-label facts are checked against DailyMed.",
+  },
   { id: "vogue-first-person", name: "Vogue · Beauty Secrets", jurisdiction: "International celebrity interviews", region: "Global", type: "First-person media", covers: ["Dated product demonstrations", "Publicly disclosed brand relationships"], cadence: "At publication and before profile updates", url: "https://www.vogue.com/video/series/beauty-secrets", domains: ["vogue.com"], note: "Evidence of what was said or shown, not of product efficacy. Publisher may use affiliate links." },
   // ---------------------------------------------------------------- United States
   {
