@@ -2,10 +2,10 @@
 
 ## Scope and evidence
 
-Four existing files are corrected or updated: the bemotrizinol dispatch, bemotrizinol ingredient file, general sunscreen file and imported-sunscreen trend. The June 9 FDA announcement date remains; December 2 entries distinguish new information from corrected blanket statements. Grades do not rate brands or imported-product superiority.
+Four existing files are corrected or updated: the bemotrizinol dispatch, bemotrizinol ingredient file, general sunscreen file and imported-sunscreen trend. The June 9 FDA announcement date remains; December 2 entries distinguish new information from corrected blanket statements. The import trend changes from grade B to Context: its sources provide regulatory and purchasing context, not comparative human evidence for imported-product superiority. Other grades do not rate brands.
 
 - FDA June 9 announcement and current sunscreen Q&A: monograph permission is distinct from individual product approval. The Q&A dates OTC000039 to June 10.
-- FDA final order OTC000039, indexed primary text of page 12, sections V–VI: stated effective date August 9 subject to dispute provision; 18 months of exclusivity scoped to DSM and relevant licensees, assignees or successors. The PDF was not re-requested through a previously denied source path.
+- FDA final order OTC000039, indexed primary text of page 12, sections V–VI: stated effective date August 9 subject to dispute provision; 18 months of exclusivity scoped to DSM and relevant licensees, assignees or successors. The PDF was not directly requested; previously reported source-access restrictions remain in force.
 - DailyMed SPL XML and public label pages: exact U.S. NDCs 82046-143 (Anthelios), 84803-116 (Unblock), 84803-117 (Fave). All three public pages answered HTTP 200. XML active strengths and marketing-start fields were reconciled independently; percentages are grams per 100 mL equivalents. Anthelios: BEMT 2%, avobenzone 3%, homosalate 11%, octisalate 5%, octocrylene 6%; recorded start October 20. Unblock: BEMT 3%, octocrylene 6%, zinc oxide 10%; August 9. Fave: BEMT 5%, avobenzone 3%, octisalate 5%; September 1.
 - Exact La Roche-Posay U.S. Anthelios product listing: matching active percentages and commercial product offer. Not proof of stock, fulfillment, comparative efficacy or FDA product approval. Commercial source registered as Manufacturer. No overseas Anthelios or Australian Fave Fluid formula substituted.
 
